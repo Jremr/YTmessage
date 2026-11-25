@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-18",
+  "updated": "2026-11-25",
   "levels": [
-    { "label": "Resistance", "price": "29005.25  |  64922.37" },
-    { "label": "Support", "price": "27601.25  |  55022.77" },
+    { "label": "Resistance", "price": "27930.68  |  64922.37" },
+    { "label": "Support", "price": "25212.61  |  55022.77" },
     { "label": "NQ Upper", "price": 28407.25 },
     { "label": "NQ Lower", "price": 27406.25 },
-    { "label": "NQ AOI", "price": 27900.25 },
+    { "label": "NQ AOI", "price": 25497.06 },
     { "label": "BTC Upper", "price": 63069.42 },
     { "label": "BTC Lower", "price": 61724.05 },
     { "label": "BTC AOI", "price": 58310.19 }

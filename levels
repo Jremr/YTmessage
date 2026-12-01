@@ -6,7 +6,7 @@
     { "label": "NQ Upper", "price": 28407.25 },
     { "label": "NQ Lower", "price": 27406.25 },
     { "label": "NQ AOI", "price": 25497.06 },
-    { "label": "BTC Upper", "price": 63069.42 },
+    { "label": "BTC Upper", "price": 60,669.92 },
     { "label": "BTC Lower", "price": 61724.05 },
     { "label": "BTC AOI", "price": 58310.19 }
   ]
